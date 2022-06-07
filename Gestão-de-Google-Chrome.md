@@ -4,4 +4,6 @@
 
 **Outros**
 
+[Admx](https://admx.help/?Category=Chrome&Language=pt-br) <br>
+
 
