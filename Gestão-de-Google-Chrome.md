@@ -1,4 +1,5 @@
 [Doc Google Chrome](https://support.google.com/chrome/?hl=pt-BR#topic=9796470) <br>
+[Doc Google DevTools](https://developer.chrome.com/docs/devtools?hl=pt-br) <br>
 
 [Curso de Google Chrome](https://www.youtube.com/watch?v=dJVxi1rlC9M&list=PL8qpOP3uDXcV3-9X7pzzlF1yb5mbd3V6-&index=2) <br>
 [Acelerar Google Chrome ao Máximo](https://www.youtube.com/watch?v=RGAnHLL_sPo&list=PLlPtd7UvyjntxxPRzjI_czjrk7H33_eAK) <br>
